@@ -93,6 +93,53 @@
           ]
         }
       ]
+    },
+    {
+      "id": "body parts",
+      "title": "body parts",
+      "lessons": [
+        {
+          "id": "bodyparts1",
+          "title": "Basic Body Parts",
+          "thumbnail": "images/bodyparts1.jpg",
+          "video": "videos/firstvid.mp4",
+          "questions": [
+            {
+              "question": "What body part did she say?",
+              "answers": ["Foot", "Chin", "Teeth", "Hair"],
+              "correct": 1
+            },
+            {
+              "question": "What body part did she say'?",
+              "answers": ["Neck", "Back", "Forehead", "Stomach"],
+              "correct": 0
+            },
+            {
+              "question": "What body part did she say?",
+              "answers": ["Arm", "Mouth", "Nose", "Throat"],
+              "correct": 2
+            }
+          ]
+        },
+        {
+          "id": "bodyparts2",
+          "title": "Advanced Body Parts",
+          "thumbnail": "images/bodyparts2.jpg",
+          "video": "videos/firstvid.mp4",
+          "questions": [
+            {
+              "question": "How do you say 'I would like...'?",
+              "answers": ["Quisiera...", "Necesito...", "Tengo...", "Voy a..."],
+              "correct": 0
+            },
+            {
+              "question": "How do you ask for the check?",
+              "answers": ["¿Qué recomienda?", "La cuenta, por favor", "¿Cuánto cuesta?", "Buen provecho"],
+              "correct": 1
+            }
+          ]
+        }
+      ]
     }
   ]
 }
