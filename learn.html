@@ -28,40 +28,34 @@
     <h1>Learn with Videos</h1>
   </header>
 
-  <!-- Category Section -->
-  <section class="category">
-    <h2>Greetings</h2>
-    <div class="row">
+  <!-- Categories get built here from data/lessons.json -->
+  <main id="lessons"></main>
 
-      <a href="pages/lesson.html?unit=greetings1" class="card">
-        <img src="images/greetings1.jpg">
-        <p>Hello & Introductions</p>
-      </a>
+  <script>
+    fetch("data/lessons.json")
+      .then(res => res.json())
+      .then(data => {
+        const main = document.getElementById("lessons");
 
-      <a href="pages/lesson.html?unit=greetings2" class="card">
-        <img src="images/greetings2.jpg">
-        <p>Casual Greetings</p>
-      </a>
-
-    </div>
-  </section>
-
-  <section class="category">
-    <h2>Food</h2>
-    <div class="row">
-
-      <a href="pages/lesson.html?unit=food1" class="card">
-        <img src="images/food1.jpg">
-        <p>Basic Foods</p>
-      </a>
-
-      <a href="pages/lesson.html?unit=food2" class="card">
-        <img src="images/food2.jpg">
-        <p>Ordering Food</p>
-      </a>
-
-    </div>
-  </section>
+        main.innerHTML = data.categories.map(cat => `
+          <section class="category">
+            <h2>${cat.title}</h2>
+            <div class="row">
+              ${cat.lessons.map(l => `
+                <a href="pages/lesson.html?unit=${l.id}" class="card">
+                  <img src="${l.thumbnail}" alt="${l.title}">
+                  <p>${l.title}</p>
+                </a>
+              `).join("")}
+            </div>
+          </section>
+        `).join("");
+      })
+      .catch(() => {
+        document.getElementById("lessons").innerHTML =
+          "<p style='text-align:center;padding:40px;'>Couldn't load lessons. Check data/lessons.json.</p>";
+      });
+  </script>
 
 </body>
 </html>
