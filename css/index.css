@@ -59,14 +59,7 @@ nav{
 .text-box p{
     font-size: 20px;
 }
-.text-box h3{
-    width: 55%;           /* narrower column, like your example */
-    margin-left: 35%;     /* pushes it right, which is the main change */
-    text-align: left;     /* keeps the lines reading normally */
-    font-size: 20px;
-    line-height: 1.0;     /* more breathing room between lines */
-    margin-top: 15px;
-}
+
 .hero-btn{
     display: inline-block;
     text-decoration: none;
@@ -110,7 +103,8 @@ nav{
     }
     .nav-links ul{
         padding: 30px;
-    }
+        }
+
 }
 /*----------------learning section------------*/
 
