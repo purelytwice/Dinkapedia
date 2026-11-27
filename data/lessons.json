@@ -1,0 +1,98 @@
+{
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "Greetings",
+      "lessons": [
+        {
+          "id": "greetings1",
+          "title": "Hello & Introductions",
+          "thumbnail": "images/greetings1.jpg",
+          "video": "videos/firstvid.mp4",
+          "questions": [
+            {
+              "question": "How do you say 'Hello' in Dinka?",
+              "answers": ["Kudual", "Adios", "Gracias", "Buenas noches"],
+              "correct": 0
+            },
+            {
+              "question": "What does 'Me llamo...' mean?",
+              "answers": ["Where are you from?", "My name is...", "How are you?", "See you later"],
+              "correct": 1
+            },
+            {
+              "question": "How do you ask 'What is your name?'",
+              "answers": ["¿Cómo estás?", "¿De dónde eres?", "¿Cómo te llamas?", "¿Qué hora es?"],
+              "correct": 2
+            }
+          ]
+        },
+        {
+          "id": "greetings2",
+          "title": "Casual Greetings",
+          "thumbnail": "images/greetings2.jpg",
+          "video": "videos/firstvid.mp4",
+          "questions": [
+            {
+              "question": "Which greeting is the most casual?",
+              "answers": ["Buenos días", "¿Qué tal?", "Mucho gusto", "Buenas tardes"],
+              "correct": 1
+            },
+            {
+              "question": "How do you say 'See you later'?",
+              "answers": ["Hasta luego", "Por favor", "De nada", "Lo siento"],
+              "correct": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "lessons": [
+        {
+          "id": "food1",
+          "title": "Basic Foods",
+          "thumbnail": "images/food1.jpg",
+          "video": "videos/firstvid.mp4",
+          "questions": [
+            {
+              "question": "What does 'pan' mean?",
+              "answers": ["Rice", "Bread", "Water", "Meat"],
+              "correct": 1
+            },
+            {
+              "question": "How do you say 'apple'?",
+              "answers": ["Manzana", "Naranja", "Plátano", "Uva"],
+              "correct": 0
+            },
+            {
+              "question": "What does 'agua' mean?",
+              "answers": ["Juice", "Milk", "Water", "Soda"],
+              "correct": 2
+            }
+          ]
+        },
+        {
+          "id": "food2",
+          "title": "Ordering Food",
+          "thumbnail": "images/food2.jpg",
+          "video": "videos/firstvid.mp4",
+          "questions": [
+            {
+              "question": "How do you say 'I would like...'?",
+              "answers": ["Quisiera...", "Necesito...", "Tengo...", "Voy a..."],
+              "correct": 0
+            },
+            {
+              "question": "How do you ask for the check?",
+              "answers": ["¿Qué recomienda?", "La cuenta, por favor", "¿Cuánto cuesta?", "Buen provecho"],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
